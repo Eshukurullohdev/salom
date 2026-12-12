@@ -34,3 +34,7 @@ let span = document.querySelector("span")
 btn.addEventListener("click", function() {
     span.classList.toggle("list")
 })
+
+
+console.log("Yangi code");
+
