@@ -38,3 +38,5 @@ btn.addEventListener("click", function() {
 
 console.log("Yangi code");
 
+
+let yangi = document.createElement("div")
